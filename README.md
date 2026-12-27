@@ -4,9 +4,12 @@ A reinforcement learning project that trains DQN-based agents to play a grid-bas
 
 ## Project Structure
 
-- `models_training.ipynb` - Training notebook for DQN, Double DQN, and Dueling DQN agents
+- `models training.ipynb` - Training notebook for DQN, Double DQN, and Dueling DQN agents
+- `FB_Agent_nb.ipynb` - Additional agent notebook
+- `football_visualizations.ipynb` - Visualizations of training results
 - `football_rl_pygame.py` - Visualization tool to watch trained agents play
-- Checkpoint files (`.pt` format) - Saved model weights from training
+- `all_models/` - Saved model checkpoints (`.pt` format) and training history
+- `Reports/` - Project reports
 
 ## Requirements
 
